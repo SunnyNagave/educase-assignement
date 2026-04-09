@@ -1,0 +1,43 @@
+.signup-page{
+    text-align: left;
+    color: #1D2226;
+    width: 94%;
+    padding: 0px 3%;
+    margin-top: 5svh;
+}
+
+.signup-heading{
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 5svh;
+}
+
+.custom-radio .MuiRadio-root {
+    transform: scale(0.7); 
+}
+
+.custom-radio .MuiRadio-root {
+    color: gray;
+}
+
+.custom-radio .MuiRadio-root.Mui-checked {
+    color: #642AF5;
+}
+
+.custom-radio .MuiFormControlLabel-label {
+    font-size: 0.8rem;
+    color: #1D2226;
+}
+
+.custom-form-label.MuiFormLabel-root {
+    font-size: 0.8rem;
+    color:#1D2226;
+}
+
+.MuiFormLabel-asterisk {
+    color: red;
+}
+
+.btn-signup{
+    margin-top: 17svh !important;
+}

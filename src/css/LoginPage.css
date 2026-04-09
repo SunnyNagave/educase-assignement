@@ -1,0 +1,79 @@
+.error-component{
+    color: red;
+    width: 96%;
+    padding: 0px 2%;
+    margin-top: 1%;
+    font-size: 0.7rem;
+}
+
+.login-page{
+    margin-top: 5svh;
+    width: 94%;
+    padding: 0px 3%;
+    text-align: left;
+}
+
+.login-heading{
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1D2226;
+}
+
+.login-subheading{
+    font-size: 0.8rem;
+}
+
+.custom-textfield .MuiOutlinedInput-root {
+    font-size: 0.8rem; 
+    border-radius: 5px;
+    color: #919191;
+}
+
+.custom-textfield .MuiInputLabel-root {
+    color: #6C25FF;
+    font-size: 0.8rem;
+}
+
+.custom-textfield .MuiInputLabel-root.Mui-focused {
+    color: #6C25FF;
+    
+}
+
+.custom-textfield .MuiOutlinedInput-notchedOutline {
+    border-color: #CBCBCB;
+}
+
+.custom-textfield .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: #CBCBCB;
+}
+
+.custom-textfield .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #CBCBCB;
+}
+
+
+.custom-textfield .MuiInputLabel-root.Mui-disabled {
+    color: #aaa;
+}
+
+.custom-button.MuiButton-root {
+    font-size: 14px;
+    text-transform: none; /* remove uppercase */
+    border-radius: 8px;
+    width: 100%;
+}
+
+.custom-button.MuiButton-contained {
+    background-color: #6C25FF;
+    color: #FFF;
+}
+
+.custom-button.MuiButton-contained:hover {
+    background-color: #5a52e0;
+    color: #FFF;
+}
+
+.custom-button.Mui-disabled {
+    background-color: #ccc !important;
+    color: #666 !important;
+}
